@@ -1,0 +1,28 @@
+/* Seasonal decoration only: retain the existing page geometry. */
+body:before{opacity:1;background:linear-gradient(180deg,#0d0f121a,#0d0f1270 85%),url('/art/winter-cats.webp') center center/cover no-repeat}
+.landing-hero{background:linear-gradient(90deg,#0d0f12b3 0%,#0d0f1266 47%,#0d0f1200 80%)}
+.landing h1{font-size:clamp(28px,3.8vw,52px);letter-spacing:-1.5px;line-height:1.15}.winter-headline{white-space:nowrap}.landing h1 em{display:inline-block;margin-top:8px;font-size:clamp(32px,4.2vw,58px)}
+.winter-garland{position:relative;width:100%;height:20px;display:flex;align-items:flex-start;justify-content:space-around;pointer-events:none;z-index:2;border-top:1px solid #86724b;border-radius:0 0 50% 50%;margin-bottom:-20px}.winter-garland i{width:5px;height:8px;background:#ffdeb1;border-radius:50%;box-shadow:0 0 7px 2px #e6a14a75;margin-top:3px;transform:rotate(8deg)}.winter-garland i:nth-child(3n){margin-top:11px;background:#f7d39b}.winter-garland i:nth-child(4n){margin-top:7px;transform:rotate(-9deg)}
+@media(max-width:850px){.landing-hero{background:linear-gradient(90deg,#0d0f12c9,#0d0f1270 70%,#0d0f1233)}}
+@media(max-width:570px){body:before{background-position:center center}.landing-hero{background:linear-gradient(90deg,#0d0f12cc,#0d0f1280)}.landing h1{font-size:clamp(19px,5.6vw,31px);letter-spacing:-.7px}.landing h1 em{font-size:clamp(27px,7vw,39px);letter-spacing:-1px}.winter-garland i:nth-child(even){display:none}}
+/* Center only the requested headline; keep all other content in place. */
+.landing-hero .winter-headline{position:relative;display:inline-block;width:max-content;max-width:none;left:calc((min(1480px, 100vw) - 148px) / 2);transform:translateX(-50%)}
+@media(max-width:850px){.landing-hero .winter-headline{left:calc((100vw - 96px) / 2)}}
+@media(max-width:570px){.landing-hero .winter-headline{left:calc((100vw - 64px) / 2)}}
+
+.landing-seal-logo{width:72px;height:72px;object-fit:contain;clip-path:polygon(49% 3%,86% 24%,86% 59%,91% 59%,94% 66%,91% 82%,84% 80%,49% 97%,15% 80%,7% 82%,4% 66%,7% 59%,12% 59%,12% 24%)}
+/* Center the complete hero copy, retaining the existing hero dimensions. */
+.landing-hero{backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);background:#0d0f1266}
+.landing-copy{margin-left:auto;margin-right:auto;text-align:center}
+.landing-actions{justify-content:center}
+.landing-hero .winter-headline{position:static;left:auto;transform:none;display:inline;white-space:nowrap}
+.landing-seal{display:none}
+@media(max-width:850px){.landing-hero{background:#0d0f1280}}
+@media(max-width:570px){.landing-hero{background:#0d0f1299}}
+
+.landing-copy>.eyebrow{justify-content:center}
+
+/* Decorative snow only: preserve existing card geometry and typography. */
+.landing-steps article{position:relative}
+.landing-steps article:before{content:'';position:absolute;left:-12px;right:-12px;top:-66px;height:145px;background:url('/art/snow-corner-powder-preview.webp') center/100% 100% no-repeat;pointer-events:none}
+.landing-steps article:after{content:'';position:absolute;left:5px;right:5px;top:2px;height:26px;pointer-events:none;opacity:.65;background-image:radial-gradient(circle at 8% 12%,#f0f5f9 0 .8px,transparent 1.2px),radial-gradient(circle at 25% 35%,#f0f5f9 0 .6px,transparent 1px),radial-gradient(circle at 68% 18%,#f0f5f9 0 .8px,transparent 1.3px);background-size:31px 17px,43px 23px,29px 19px;mask-image:linear-gradient(90deg,#000 0%,#000a 5%,transparent 18%,transparent 82%,#000a 95%,#000 100%)}
